@@ -1,7 +1,8 @@
 # Higher-Dimensional Tate Conjecture, Standard Conjecture D, and Milne's Formula in All Positive Characteristics
 
 **Author:** Minh Khoa Pham (`Independent researcher`) · **License:** CC BY 4.0  
-**Companion Paper ($d \le 3$):** [`hexagon:2612.04925v1`](https://hexagonmath.org/abs/2612.04925)
+**Preprint:** [`hexagon:2612.05009v1`](https://hexagonmath.org/abs/2612.05009)  
+**Companion Paper ($d \le 3$):** [`hexagon:2612.04925v1`](https://hexagonmath.org/abs/2612.04925) ([`tate-charp-threefolds`](https://github.com/robertkohahimn/tate-charp-threefolds))
 
 ## Headline Results (From Rational Divisorial Tate & $H^2(1)$ Frobenius Semisimplicity — Unconditional under OpenAI `[Tate26]`)
 1. **Engine 1 — Bloch–Srinivas + de Jong Master Theorem (Theorem 1.3 & Corollaries 1.6–1.7):** Full Tate conjecture in all codimensions, $\ell$-adic & crystalline Frobenius semisimplicity, Milne's $\widehat{\mathbb{Z}}(r)$ special-value formula at every $s \in \mathbb{Z}$, and full Standard Conjecture $D$ over algebraic extensions of $\mathbb{F}_p$ for **every smooth projective uniruled fourfold** (cubic, Gushel–Mukai in $p = 2, 3$; quartic $h^{3,1}=21$ & quintic $h^{3,1}=120$ fourfolds) and **every smooth projective Fano / RCC fivefold** in **all characteristics $p > 0$**.
